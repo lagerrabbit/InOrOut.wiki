@@ -8,7 +8,7 @@ To produce a webpage?? that visualises twitter users preference for leaving the 
 ## Schedule: 
 
 ### June 2nd: short presentation
-* background research - works you saw that influenced the team’s direction
+* [background research](https://github.com/lagerrabbit/InOrOut/wiki/Background-Research) - works you saw that influenced the team’s direction
 * a detailed technical specification on the technologies you’re to use. For example, if you are doing data visualization, we’ll want to hear about:
   * the type of data you’re getting
   * the source
